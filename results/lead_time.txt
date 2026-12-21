@@ -1,0 +1,2 @@
+first warning: t=3.7s, 2.8s before the crash
+first danger: t=4.7s, 1.8s before the crash
