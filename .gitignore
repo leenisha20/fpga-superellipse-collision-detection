@@ -1,0 +1,10 @@
+*.jou
+*.log
+*.vcd
+__pycache__/
+.Xil/
+*.runs/
+*.cache/
+db/
+incremental_db/
+output_files/
