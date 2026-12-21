@@ -1,0 +1,8 @@
+<routes>
+  <vType id="car" length="4.5" width="1.8" accel="2.6" decel="4.5"/>
+  <vType id="slow" length="4.5" width="1.8" maxSpeed="8"/>
+  <route id="r0" edges="road"/>
+  <vehicle id="ego" type="car" route="r0" depart="0" departLane="0" departPos="5" departSpeed="20" color="0,1,0"/>
+  <vehicle id="lead" type="slow" route="r0" depart="0" departLane="0" departPos="90" departSpeed="8" color="1,0,0"/>
+  <vehicle id="side" type="car" route="r0" depart="0" departLane="1" departPos="30" departSpeed="15" color="1,1,0"/>
+</routes>
