@@ -24,6 +24,9 @@ with open("results/relative_positions.csv", "w", newline="") as f:
         if "ego" not in cars:
             continue
         ex, ey, eyaw, ev = state("ego")
+        traci.vehicle.setLaneChangeMode("ego", 0)   # no automatic lane changes
+        if "lead" in cars and math.dist(traci.vehicle.getPosition("ego"), traci.vehicle.getPosition("lead")) < 22:
+            traci.vehicle.changeLane("ego", 1, 100)  # late lane change
         for v in cars:
             if v == "ego":
                 continue
