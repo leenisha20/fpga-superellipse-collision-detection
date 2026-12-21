@@ -8,6 +8,12 @@ flowchart LR
   A[SUMO] --> B[Python: relative positions] --> C[Python: bicycle model prediction] --> D[Verilog: superellipse check] --> E[safe / warning / danger]
 ```
 
+##Demo
+
+
+https://github.com/user-attachments/assets/3e557953-a6a1-4b26-9b48-214cc982b9de
+
+
 ## Method
 A car is inside the safety region if (dx/a)^4 + (dy/b)^4 <= 1,
 with a = 10 m + 1 s x ego speed and b = 2.5 m.
