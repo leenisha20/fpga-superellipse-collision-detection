@@ -1,0 +1,10 @@
+<routes>
+  <vType id="car" length="4.5" width="1.8" sigma="0"/>
+  <route id="re" edges="a_j1 j1_rw rw_rs rs_re rb"/>
+  <route id="rc" edges="cn_j1 j1_cs"/>
+  <route id="rn" edges="n_in rn_rw rw_rs rs_re rb"/>
+  <vehicle id="ego" type="car" route="re" depart="0" departSpeed="12" color="0,1,0"/>
+  <vehicle id="rl" type="car" route="rc" depart="9" departSpeed="14" color="1,0,0"/>
+  <flow id="cross" type="car" route="rc" begin="0" end="150" period="7" departSpeed="10" color="1,1,0"/>
+  <flow id="ring" type="car" route="rn" begin="12" end="150" period="8" departSpeed="8" color="0,1,1"/>
+</routes>

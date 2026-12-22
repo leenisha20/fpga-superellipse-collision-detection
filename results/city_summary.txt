@@ -1,0 +1,9 @@
+Result: NO COLLISION
+Smallest gap to a car ahead in the same lane: 15.6 m
+Time steps safe / warning / danger: 570 / 9 / 2
+
+t=9.1s  EVENT: car rl will run the red light
+t=17.7s  rl: SLOWING / STOPPING
+t=17.9s  clear: speeding up
+t=19.7s  rl: SLOWING / STOPPING
+t=19.9s  clear: speeding up

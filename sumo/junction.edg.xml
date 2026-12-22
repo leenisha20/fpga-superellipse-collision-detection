@@ -1,0 +1,25 @@
+<edges>
+  <edge id="w_in" from="W" to="J" numLanes="1" speed="14" width="14"/>
+  <edge id="n_in" from="Nn" to="J" numLanes="1" speed="10" width="10"/>
+  <edge id="j_n" from="J" to="Nn" numLanes="1" speed="10" width="10"/>
+  <edge id="s_in" from="Ss" to="J" numLanes="1" speed="10" width="10"/>
+  <edge id="j_s" from="J" to="Ss" numLanes="1" speed="10" width="10"/>
+  <edge id="in3" from="J" to="R3" numLanes="1" speed="14" width="14"/>
+  <edge id="out3" from="R3" to="J" numLanes="1" speed="14" width="14"/>
+  <edge id="in0" from="O0" to="R0" numLanes="1" speed="12" width="10"/>
+  <edge id="out0" from="R0" to="O0" numLanes="1" speed="12" width="10"/>
+  <edge id="in1" from="O1" to="R1" numLanes="1" speed="12" width="10"/>
+  <edge id="out1" from="R1" to="O1" numLanes="1" speed="12" width="10"/>
+  <edge id="in2" from="O2" to="R2" numLanes="1" speed="12" width="10"/>
+  <edge id="out2" from="R2" to="O2" numLanes="1" speed="12" width="10"/>
+  <edge id="in4" from="O4" to="R4" numLanes="1" speed="12" width="10"/>
+  <edge id="out4" from="R4" to="O4" numLanes="1" speed="12" width="10"/>
+  <edge id="in5" from="O5" to="R5" numLanes="1" speed="12" width="10"/>
+  <edge id="out5" from="R5" to="O5" numLanes="1" speed="12" width="10"/>
+  <edge id="r0" from="R0" to="R5" numLanes="1" speed="8" width="11" shape="542.29,-15.39 534.47,-28.93"/>
+  <edge id="r1" from="R1" to="R0" numLanes="1" speed="8" width="11" shape="534.47,28.93 542.29,15.39"/>
+  <edge id="r2" from="R2" to="R1" numLanes="1" speed="8" width="11" shape="492.19,44.32 507.81,44.32"/>
+  <edge id="r3" from="R3" to="R2" numLanes="1" speed="8" width="11" shape="457.71,15.39 465.53,28.93"/>
+  <edge id="r4" from="R4" to="R3" numLanes="1" speed="8" width="11" shape="465.53,-28.93 457.71,-15.39"/>
+  <edge id="r5" from="R5" to="R4" numLanes="1" speed="8" width="11" shape="507.81,-44.32 492.19,-44.32"/>
+</edges>

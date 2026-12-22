@@ -1,0 +1,12 @@
+<nodes>
+  <node id="A" x="-300.00" y="0.00" type="priority"/>
+  <node id="J1" x="0.00" y="0.00" type="traffic_light"/>
+  <node id="CN" x="0.00" y="150.00" type="priority"/>
+  <node id="CS" x="0.00" y="-150.00" type="priority"/>
+  <node id="NN" x="200.00" y="150.00" type="priority"/>
+  <node id="B" x="500.00" y="0.00" type="priority"/>
+  <node id="RE" x="220.00" y="0.00" type="priority"/>
+  <node id="RN" x="200.00" y="20.00" type="priority"/>
+  <node id="RW" x="180.00" y="0.00" type="priority"/>
+  <node id="RS" x="200.00" y="-20.00" type="priority"/>
+</nodes>

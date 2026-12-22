@@ -1,0 +1,9 @@
+<configuration>
+  <input>
+    <net-file value="city.net.xml"/>
+    <route-files value="city.rou.xml"/>
+  </input>
+  <time>
+    <step-length value="0.1"/>
+  </time>
+</configuration>

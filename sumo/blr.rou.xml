@@ -1,0 +1,146 @@
+<routes>
+  <vType id="car" length="4.5" width="1.8" sigma="0.5" lcSublane="1"/>
+  <vType id="ego" length="4.5" width="1.8" sigma="0" maxSpeed="14" color="0,1,0"/>
+  <vType id="bike" vClass="motorcycle" length="2" width="0.8" maxSpeed="16" sigma="0.6" latAlignment="arbitrary" minGapLat="0.15" lcSublane="10" impatience="1" color="1,0.6,0"/>
+  <vType id="auto" length="2.6" width="1.4" maxSpeed="11" sigma="0.5" lcSublane="3" color="1,1,0"/>
+  <vType id="bus" vClass="bus" length="12" width="2.5" maxSpeed="9" sigma="0.3" color="0.8,0,0"/>
+  <route id="ego_route" edges="in0 r0 r11 r10 r9 out8"/>
+  <routeDistribution id="d0">
+    <route id="p0_2" edges="in0 r0 r11 r10 r9 r8 r7 r6 r5 r4 r3 out2"/>
+    <route id="p0_4" edges="in0 r0 r11 r10 r9 r8 r7 r6 r5 out4"/>
+    <route id="p0_6" edges="in0 r0 r11 r10 r9 r8 r7 out6"/>
+    <route id="p0_8" edges="in0 r0 r11 r10 r9 out8"/>
+    <route id="p0_10" edges="in0 r0 r11 out10"/>
+  </routeDistribution>
+  <routeDistribution id="d1">
+    <route id="p1_3" edges="in1 r1 r0 r11 r10 r9 r8 r7 r6 r5 r4 out3"/>
+    <route id="p1_5" edges="in1 r1 r0 r11 r10 r9 r8 r7 r6 out5"/>
+    <route id="p1_7" edges="in1 r1 r0 r11 r10 r9 r8 out7"/>
+    <route id="p1_9" edges="in1 r1 r0 r11 r10 out9"/>
+    <route id="p1_11" edges="in1 r1 r0 out11"/>
+  </routeDistribution>
+  <routeDistribution id="d2">
+    <route id="p2_4" edges="in2 r2 r1 r0 r11 r10 r9 r8 r7 r6 r5 out4"/>
+    <route id="p2_6" edges="in2 r2 r1 r0 r11 r10 r9 r8 r7 out6"/>
+    <route id="p2_8" edges="in2 r2 r1 r0 r11 r10 r9 out8"/>
+    <route id="p2_10" edges="in2 r2 r1 r0 r11 out10"/>
+    <route id="p2_0" edges="in2 r2 r1 out0"/>
+  </routeDistribution>
+  <routeDistribution id="d3">
+    <route id="p3_5" edges="in3 r3 r2 r1 r0 r11 r10 r9 r8 r7 r6 out5"/>
+    <route id="p3_7" edges="in3 r3 r2 r1 r0 r11 r10 r9 r8 out7"/>
+    <route id="p3_9" edges="in3 r3 r2 r1 r0 r11 r10 out9"/>
+    <route id="p3_11" edges="in3 r3 r2 r1 r0 out11"/>
+    <route id="p3_1" edges="in3 r3 r2 out1"/>
+  </routeDistribution>
+  <routeDistribution id="d4">
+    <route id="p4_6" edges="in4 r4 r3 r2 r1 r0 r11 r10 r9 r8 r7 out6"/>
+    <route id="p4_8" edges="in4 r4 r3 r2 r1 r0 r11 r10 r9 out8"/>
+    <route id="p4_10" edges="in4 r4 r3 r2 r1 r0 r11 out10"/>
+    <route id="p4_0" edges="in4 r4 r3 r2 r1 out0"/>
+    <route id="p4_2" edges="in4 r4 r3 out2"/>
+  </routeDistribution>
+  <routeDistribution id="d5">
+    <route id="p5_7" edges="in5 r5 r4 r3 r2 r1 r0 r11 r10 r9 r8 out7"/>
+    <route id="p5_9" edges="in5 r5 r4 r3 r2 r1 r0 r11 r10 out9"/>
+    <route id="p5_11" edges="in5 r5 r4 r3 r2 r1 r0 out11"/>
+    <route id="p5_1" edges="in5 r5 r4 r3 r2 out1"/>
+    <route id="p5_3" edges="in5 r5 r4 out3"/>
+  </routeDistribution>
+  <routeDistribution id="d6">
+    <route id="p6_8" edges="in6 r6 r5 r4 r3 r2 r1 r0 r11 r10 r9 out8"/>
+    <route id="p6_10" edges="in6 r6 r5 r4 r3 r2 r1 r0 r11 out10"/>
+    <route id="p6_0" edges="in6 r6 r5 r4 r3 r2 r1 out0"/>
+    <route id="p6_2" edges="in6 r6 r5 r4 r3 out2"/>
+    <route id="p6_4" edges="in6 r6 r5 out4"/>
+  </routeDistribution>
+  <routeDistribution id="d7">
+    <route id="p7_9" edges="in7 r7 r6 r5 r4 r3 r2 r1 r0 r11 r10 out9"/>
+    <route id="p7_11" edges="in7 r7 r6 r5 r4 r3 r2 r1 r0 out11"/>
+    <route id="p7_1" edges="in7 r7 r6 r5 r4 r3 r2 out1"/>
+    <route id="p7_3" edges="in7 r7 r6 r5 r4 out3"/>
+    <route id="p7_5" edges="in7 r7 r6 out5"/>
+  </routeDistribution>
+  <routeDistribution id="d8">
+    <route id="p8_10" edges="in8 r8 r7 r6 r5 r4 r3 r2 r1 r0 r11 out10"/>
+    <route id="p8_0" edges="in8 r8 r7 r6 r5 r4 r3 r2 r1 out0"/>
+    <route id="p8_2" edges="in8 r8 r7 r6 r5 r4 r3 out2"/>
+    <route id="p8_4" edges="in8 r8 r7 r6 r5 out4"/>
+    <route id="p8_6" edges="in8 r8 r7 out6"/>
+  </routeDistribution>
+  <routeDistribution id="d9">
+    <route id="p9_11" edges="in9 r9 r8 r7 r6 r5 r4 r3 r2 r1 r0 out11"/>
+    <route id="p9_1" edges="in9 r9 r8 r7 r6 r5 r4 r3 r2 out1"/>
+    <route id="p9_3" edges="in9 r9 r8 r7 r6 r5 r4 out3"/>
+    <route id="p9_5" edges="in9 r9 r8 r7 r6 out5"/>
+    <route id="p9_7" edges="in9 r9 r8 out7"/>
+  </routeDistribution>
+  <routeDistribution id="d10">
+    <route id="p10_0" edges="in10 r10 r9 r8 r7 r6 r5 r4 r3 r2 r1 out0"/>
+    <route id="p10_2" edges="in10 r10 r9 r8 r7 r6 r5 r4 r3 out2"/>
+    <route id="p10_4" edges="in10 r10 r9 r8 r7 r6 r5 out4"/>
+    <route id="p10_6" edges="in10 r10 r9 r8 r7 out6"/>
+    <route id="p10_8" edges="in10 r10 r9 out8"/>
+  </routeDistribution>
+  <routeDistribution id="d11">
+    <route id="p11_1" edges="in11 r11 r10 r9 r8 r7 r6 r5 r4 r3 r2 out1"/>
+    <route id="p11_3" edges="in11 r11 r10 r9 r8 r7 r6 r5 r4 out3"/>
+    <route id="p11_5" edges="in11 r11 r10 r9 r8 r7 r6 out5"/>
+    <route id="p11_7" edges="in11 r11 r10 r9 r8 out7"/>
+    <route id="p11_9" edges="in11 r11 r10 out9"/>
+  </routeDistribution>
+  <flow id="car0" type="car" route="d0" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike0" type="bike" route="d0" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto0" type="auto" route="d0" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus0" type="bus" route="d0" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car1" type="car" route="d1" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike1" type="bike" route="d1" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto1" type="auto" route="d1" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus1" type="bus" route="d1" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car2" type="car" route="d2" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike2" type="bike" route="d2" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto2" type="auto" route="d2" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus2" type="bus" route="d2" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car3" type="car" route="d3" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike3" type="bike" route="d3" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto3" type="auto" route="d3" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus3" type="bus" route="d3" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car4" type="car" route="d4" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike4" type="bike" route="d4" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto4" type="auto" route="d4" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus4" type="bus" route="d4" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car5" type="car" route="d5" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike5" type="bike" route="d5" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto5" type="auto" route="d5" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus5" type="bus" route="d5" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car6" type="car" route="d6" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike6" type="bike" route="d6" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto6" type="auto" route="d6" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus6" type="bus" route="d6" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car7" type="car" route="d7" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike7" type="bike" route="d7" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto7" type="auto" route="d7" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus7" type="bus" route="d7" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car8" type="car" route="d8" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike8" type="bike" route="d8" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto8" type="auto" route="d8" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus8" type="bus" route="d8" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car9" type="car" route="d9" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike9" type="bike" route="d9" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto9" type="auto" route="d9" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus9" type="bus" route="d9" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car10" type="car" route="d10" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike10" type="bike" route="d10" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto10" type="auto" route="d10" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus10" type="bus" route="d10" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="car11" type="car" route="d11" begin="0" end="300" period="4" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bike11" type="bike" route="d11" begin="0" end="300" period="3" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="auto11" type="auto" route="d11" begin="0" end="300" period="5" departLane="random" departSpeed="5" departPosLat="random"/>
+  <flow id="bus11" type="bus" route="d11" begin="0" end="300" period="15" departLane="random" departSpeed="5" departPosLat="random"/>
+  <vType id="crawl" length="4.5" width="1.8" maxSpeed="3" sigma="0.3" color="0.6,0.6,0.6"/>
+  <route id="ring_a" edges="r11 r10 r9 out8"/>
+  <flow id="blk0" type="crawl" route="ring_a" begin="0" end="300" period="6" departLane="0" departSpeed="3"/>
+  <flow id="blk1" type="crawl" route="ring_a" begin="0" end="300" period="6" departLane="1" departSpeed="3"/>
+  <flow id="blk2" type="crawl" route="ring_a" begin="0" end="300" period="6" departLane="2" departSpeed="3"/>
+  <vehicle id="ego" type="ego" route="ego_route" depart="60" departSpeed="0"/>
+</routes>

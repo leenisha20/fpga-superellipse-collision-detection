@@ -42,3 +42,6 @@ with a = 10 m + 1 s x ego speed and b = 2.5 m.
 - Straight road, one test scenario
 - Other cars are treated as centre points at constant forward speed
 - Prediction and relative positions are computed in Python, not on the FPGA
+
+### Planner update
+The ego car now tries 7 sideways offsets from the reference line. The bicycle model predicts a 2 s path for each, and the Verilog superellipse check rejects offsets that put another vehicle inside the safety region. Other drivers brake when the ego car is in their path.

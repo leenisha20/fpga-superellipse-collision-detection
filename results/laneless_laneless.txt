@@ -1,0 +1,7 @@
+Mode: laneless
+Result: NO COLLISION
+Distance covered: 600 m in 43 s (average 14.0 m/s)
+Vehicles overtaken: 10
+Closest approach to any vehicle (centre to centre): 2.5 m
+Sideways range used: -3.8 m to 4.6 m
+Time steps safe / warning / danger: 414 / 17 / 0

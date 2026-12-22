@@ -1,0 +1,12 @@
+<configuration>
+  <input>
+    <net-file value="open.net.xml"/>
+    <route-files value="open.rou.xml"/>
+  </input>
+  <time>
+    <step-length value="0.1"/>
+  </time>
+  <processing>
+    <lateral-resolution value="0.4"/>
+  </processing>
+</configuration>

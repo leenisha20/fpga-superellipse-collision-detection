@@ -1,0 +1,12 @@
+<edges>
+  <edge id="a_j1" from="A" to="J1" numLanes="1" speed="15"/>
+  <edge id="j1_rw" from="J1" to="RW" numLanes="1" speed="15"/>
+  <edge id="rb" from="RE" to="B" numLanes="1" speed="15"/>
+  <edge id="cn_j1" from="CN" to="J1" numLanes="1" speed="15"/>
+  <edge id="j1_cs" from="J1" to="CS" numLanes="1" speed="15"/>
+  <edge id="n_in" from="NN" to="RN" numLanes="1" speed="12"/>
+  <edge id="re_rn" from="RE" to="RN" numLanes="1" speed="8" shape="217.32,10.00 210.00,17.32"/>
+  <edge id="rn_rw" from="RN" to="RW" numLanes="1" speed="8" shape="190.00,17.32 182.68,10.00"/>
+  <edge id="rw_rs" from="RW" to="RS" numLanes="1" speed="8" shape="182.68,-10.00 190.00,-17.32"/>
+  <edge id="rs_re" from="RS" to="RE" numLanes="1" speed="8" shape="210.00,-17.32 217.32,-10.00"/>
+</edges>

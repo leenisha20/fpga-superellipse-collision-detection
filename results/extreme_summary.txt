@@ -1,0 +1,12 @@
+Result: NO COLLISION
+Lane changes: 2
+Braking events: 2
+Smallest gap to a car ahead in the same lane: 15.0 m
+Time steps safe / warning / danger: 416 / 4 / 4
+
+t=3.7s  t1 ahead: BRAKING
+t=4.0s  EVENT: car k1 cuts in to lane 1 and slows down
+t=4.1s  k1 ahead: STEER to lane 2
+t=4.2s  k1 ahead: BRAKING
+t=15.0s  EVENT: car hb brakes hard to a stop
+t=27.5s  c2 ahead: STEER to lane 1

@@ -1,0 +1,25 @@
+<routes>
+  <vType id="ego" length="4.5" width="1.8" maxSpeed="16" sigma="0" color="0,1,0"/>
+  <vType id="car" length="4.5" width="1.8" maxSpeed="8" sigma="0.5" latAlignment="arbitrary" minGapLat="0.3" color="0.2,0.4,1"/>
+  <vType id="bike" vClass="motorcycle" length="2" width="0.8" maxSpeed="10" sigma="0.6" latAlignment="arbitrary" minGapLat="0.15" lcSublane="10" color="1,0.6,0"/>
+  <vType id="auto" length="2.6" width="1.4" maxSpeed="6.5" sigma="0.5" latAlignment="arbitrary" minGapLat="0.2" color="1,1,0"/>
+  <vType id="bus" vClass="bus" length="12" width="2.5" maxSpeed="5" sigma="0.3" latAlignment="arbitrary" color="0.8,0,0"/>
+  <route id="r0" edges="road"/>
+  <vehicle id="ego" type="ego" route="r0" depart="0" departPos="5" departSpeed="10" departPosLat="center"/>
+  <vehicle id="v0" type="car" route="r0" depart="0" departPos="45" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v1" type="auto" route="r0" depart="0" departPos="73" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v2" type="bike" route="r0" depart="0" departPos="101" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v3" type="bike" route="r0" depart="0" departPos="124" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v4" type="auto" route="r0" depart="0" departPos="149" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v5" type="bike" route="r0" depart="0" departPos="172" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v6" type="car" route="r0" depart="0" departPos="202" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v7" type="car" route="r0" depart="0" departPos="230" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v8" type="auto" route="r0" depart="0" departPos="252" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v9" type="bike" route="r0" depart="0" departPos="283" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v10" type="car" route="r0" depart="0" departPos="306" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v11" type="car" route="r0" depart="0" departPos="331" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v12" type="bus" route="r0" depart="0" departPos="363" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v13" type="bike" route="r0" depart="0" departPos="395" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v14" type="car" route="r0" depart="0" departPos="426" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v15" type="bike" route="r0" depart="0" departPos="448" departSpeed="5" departPosLat="random_free"/>
+</routes>

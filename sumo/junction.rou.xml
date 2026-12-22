@@ -1,0 +1,69 @@
+<routes>
+  <vTypeDistribution id="mix">
+    <vType id="car" probability="0.35" length="4.5" width="1.8" maxSpeed="8" sigma="0.5" latAlignment="arbitrary" minGapLat="0.3" color="0.2,0.4,1"/>
+    <vType id="bike" probability="0.35" vClass="motorcycle" length="2" width="0.8" maxSpeed="10" sigma="0.6" latAlignment="arbitrary" minGapLat="0.15" lcSublane="10" color="1,0.6,0"/>
+    <vType id="auto" probability="0.20" length="2.6" width="1.4" maxSpeed="6.5" sigma="0.5" latAlignment="arbitrary" minGapLat="0.2" color="1,1,0"/>
+    <vType id="bus" probability="0.10" vClass="bus" length="12" width="2.5" maxSpeed="5" sigma="0.3" latAlignment="arbitrary" color="0.8,0,0"/>
+  </vTypeDistribution>
+  <routeDistribution id="dmain">
+    <route id="m2" probability="1" edges="w_in in3 r3 out2"/>
+    <route id="m1" probability="1" edges="w_in in3 r3 r2 out1"/>
+    <route id="m0" probability="1" edges="w_in in3 r3 r2 r1 out0"/>
+    <route id="m5" probability="1" edges="w_in in3 r3 r2 r1 r0 out5"/>
+    <route id="m4" probability="1" edges="w_in in3 r3 r2 r1 r0 r5 out4"/>
+  </routeDistribution>
+  <routeDistribution id="dn">
+    <route id="dn_x" probability="6" edges="n_in j_s"/>
+    <route id="dn_0" probability="2" edges="n_in in3 r3 r2 r1 out0"/>
+    <route id="dn_2" probability="2" edges="n_in in3 r3 out2"/>
+  </routeDistribution>
+  <routeDistribution id="ds">
+    <route id="ds_x" probability="6" edges="s_in j_n"/>
+    <route id="ds_0" probability="2" edges="s_in in3 r3 r2 r1 out0"/>
+    <route id="ds_2" probability="2" edges="s_in in3 r3 out2"/>
+  </routeDistribution>
+  <routeDistribution id="d4">
+    <route id="p4_5" probability="1" edges="in4 r4 r3 r2 r1 r0 out5"/>
+    <route id="p4_2" probability="1" edges="in4 r4 r3 out2"/>
+    <route id="p4_1" probability="1" edges="in4 r4 r3 r2 out1"/>
+  </routeDistribution>
+  <routeDistribution id="d5">
+    <route id="p5_4" probability="1" edges="in5 r5 out4"/>
+    <route id="p5_2" probability="1" edges="in5 r5 r4 r3 out2"/>
+    <route id="p5_0" probability="1" edges="in5 r5 r4 r3 r2 r1 out0"/>
+  </routeDistribution>
+  <routeDistribution id="d0">
+    <route id="p0_2" probability="1" edges="in0 r0 r5 r4 r3 out2"/>
+    <route id="p0_4" probability="1" edges="in0 r0 r5 out4"/>
+    <route id="p0_5" probability="1" edges="in0 r0 out5"/>
+  </routeDistribution>
+  <routeDistribution id="d1">
+    <route id="p1_2" probability="1" edges="in1 r1 r0 r5 r4 r3 out2"/>
+    <route id="p1_0" probability="1" edges="in1 r1 out0"/>
+    <route id="p1_5" probability="1" edges="in1 r1 r0 out5"/>
+  </routeDistribution>
+  <routeDistribution id="d2">
+    <route id="p2_4" probability="1" edges="in2 r2 r1 r0 r5 out4"/>
+    <route id="p2_0" probability="1" edges="in2 r2 r1 out0"/>
+    <route id="p2_5" probability="1" edges="in2 r2 r1 r0 out5"/>
+  </routeDistribution>
+  <vehicle id="v0" type="mix" route="dmain" depart="0" departPos="45" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v1" type="mix" route="dmain" depart="0" departPos="75" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v2" type="mix" route="dmain" depart="0" departPos="107" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v3" type="mix" route="dmain" depart="0" departPos="129" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v4" type="mix" route="dmain" depart="0" departPos="160" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v5" type="mix" route="dmain" depart="0" departPos="188" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v6" type="mix" route="dmain" depart="0" departPos="217" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v7" type="mix" route="dmain" depart="0" departPos="249" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v8" type="mix" route="dmain" depart="0" departPos="280" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v9" type="mix" route="dmain" depart="0" departPos="312" departSpeed="5" departPosLat="random_free"/>
+  <vehicle id="v10" type="mix" route="dmain" depart="0" departPos="336" departSpeed="5" departPosLat="random_free"/>
+  <flow id="fn" type="mix" route="dn" begin="0" end="400" period="9" departSpeed="5" departPosLat="random_free"/>
+  <flow id="fs" type="mix" route="ds" begin="0" end="400" period="11" departSpeed="5" departPosLat="random_free"/>
+  <flow id="f4" type="mix" route="d4" begin="0" end="400" period="9" departSpeed="5" departPosLat="random_free"/>
+  <flow id="f5" type="mix" route="d5" begin="0" end="400" period="9" departSpeed="5" departPosLat="random_free"/>
+  <flow id="f0" type="mix" route="d0" begin="0" end="400" period="14" departSpeed="5" departPosLat="random_free"/>
+  <flow id="f1" type="mix" route="d1" begin="0" end="400" period="14" departSpeed="5" departPosLat="random_free"/>
+  <flow id="f2" type="mix" route="d2" begin="0" end="400" period="14" departSpeed="5" departPosLat="random_free"/>
+  <flow id="fw" type="mix" route="dmain" begin="12" end="400" period="14" departSpeed="5" departPosLat="random_free"/>
+</routes>

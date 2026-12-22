@@ -1,0 +1,15 @@
+<routes>
+  <vType id="car" length="4.5" width="1.8" sigma="0"/>
+  <vType id="truck" length="10" width="2.4" sigma="0"/>
+  <route id="r0" edges="road"/>
+  <vehicle id="ego" type="car"   route="r0" depart="0" departLane="1" departPos="5"   departSpeed="20" color="0,1,0"/>
+  <vehicle id="t1"  type="truck" route="r0" depart="0" departLane="1" departPos="90"  departSpeed="8"  color="1,0,0"/>
+  <vehicle id="c1"  type="car"   route="r0" depart="0" departLane="0" departPos="30"  departSpeed="14" color="1,1,0"/>
+  <vehicle id="c2"  type="car"   route="r0" depart="0" departLane="2" departPos="120" departSpeed="17" color="0,1,1"/>
+  <vehicle id="k1"  type="car"   route="r0" depart="0" departLane="2" departPos="0"   departSpeed="26" color="1,0,1"/>
+  <vehicle id="hb"  type="car"   route="r0" depart="0" departLane="0" departPos="200" departSpeed="16" color="1,0.5,0"/>
+  <vehicle id="st"  type="car"   route="r0" depart="0" departLane="0" departPos="380" departSpeed="0"  color="0.5,0.5,0.5"/>
+  <vehicle id="c3"  type="car"   route="r0" depart="0" departLane="2" departPos="300" departSpeed="12" color="0,0,1"/>
+  <vehicle id="t2"  type="truck" route="r0" depart="0" departLane="1" departPos="520" departSpeed="9"  color="0.6,0,0"/>
+  <vehicle id="c4"  type="car"   route="r0" depart="0" departLane="1" departPos="700" departSpeed="13" color="0,0.6,0"/>
+</routes>

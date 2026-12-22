@@ -1,0 +1,7 @@
+Result: NO COLLISION
+Vehicles in the simulation: 1
+Closest approach to any vehicle (centre to centre): 999.0 m
+Time spent stopped: 0.1 s of 62.9 s
+Time steps safe / warning / danger: 378 / 0 / 0
+
+t=25.1s  ego enters the roundabout area

@@ -1,0 +1,9 @@
+Mode: baseline
+Result: COLLISION with fn.0
+Reached the end of the route: yes
+Distance 1155 m in 171 s (average 6.7 m/s)
+Average speed: road 7.3, junction 5.0, roundabout 5.6 m/s
+Vehicles passed: 31
+Closest approach to any vehicle (centre to centre): 1.7 m
+Largest sideways distance from the reference line: 1.6 m
+Time steps safe / warning / danger: 1293 / 234 / 186

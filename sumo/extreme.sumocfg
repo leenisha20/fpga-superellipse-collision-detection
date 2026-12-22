@@ -1,0 +1,9 @@
+<configuration>
+  <input>
+    <net-file value="extreme.net.xml"/>
+    <route-files value="extreme.rou.xml"/>
+  </input>
+  <time>
+    <step-length value="0.1"/>
+  </time>
+</configuration>

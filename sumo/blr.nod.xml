@@ -1,0 +1,26 @@
+<nodes>
+  <node id="R0" x="45.00" y="0.00" type="priority"/>
+  <node id="O0" x="250.00" y="0.00" type="priority"/>
+  <node id="R1" x="38.97" y="22.50" type="priority"/>
+  <node id="O1" x="216.51" y="125.00" type="priority"/>
+  <node id="R2" x="22.50" y="38.97" type="priority"/>
+  <node id="O2" x="125.00" y="216.51" type="priority"/>
+  <node id="R3" x="0.00" y="45.00" type="priority"/>
+  <node id="O3" x="0.00" y="250.00" type="priority"/>
+  <node id="R4" x="-22.50" y="38.97" type="priority"/>
+  <node id="O4" x="-125.00" y="216.51" type="priority"/>
+  <node id="R5" x="-38.97" y="22.50" type="priority"/>
+  <node id="O5" x="-216.51" y="125.00" type="priority"/>
+  <node id="R6" x="-45.00" y="0.00" type="priority"/>
+  <node id="O6" x="-250.00" y="0.00" type="priority"/>
+  <node id="R7" x="-38.97" y="-22.50" type="priority"/>
+  <node id="O7" x="-216.51" y="-125.00" type="priority"/>
+  <node id="R8" x="-22.50" y="-38.97" type="priority"/>
+  <node id="O8" x="-125.00" y="-216.51" type="priority"/>
+  <node id="R9" x="-0.00" y="-45.00" type="priority"/>
+  <node id="O9" x="-0.00" y="-250.00" type="priority"/>
+  <node id="R10" x="22.50" y="-38.97" type="priority"/>
+  <node id="O10" x="125.00" y="-216.51" type="priority"/>
+  <node id="R11" x="38.97" y="-22.50" type="priority"/>
+  <node id="O11" x="216.51" y="-125.00" type="priority"/>
+</nodes>

@@ -1,0 +1,9 @@
+Mode: laneless
+Result: NO COLLISION
+Reached the end of the route: yes
+Distance 1155 m in 126 s (average 9.2 m/s)
+Average speed: road 10.7, junction 7.5, roundabout 6.0 m/s
+Vehicles passed: 29
+Closest approach to any vehicle (centre to centre): 2.6 m
+Largest sideways distance from the reference line: 4.1 m
+Time steps safe / warning / danger: 885 / 361 / 10
